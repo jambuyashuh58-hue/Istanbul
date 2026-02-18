@@ -952,4 +952,4 @@ function AdminSubs({t}) {
   </div>);
 }
 
-export default Home;
+export default Home; // or export default function Home() { ... }
